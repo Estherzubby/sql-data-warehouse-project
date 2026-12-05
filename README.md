@@ -40,4 +40,4 @@ Hi, I'm **Nzube Esther (Zubby)**, a data engineer who loves data analysis and so
 Feel free to connect with me:
 - GitHub: [your-username](https://github.com/your-username)
 - LinkedIn: [your-name](https://www.linkedin.com/in/onyejizu-esther-9a05562ba/)
-- Email: your-esthernzube556@gmail.com
+- Email: Esthernzube556@gmail.com
